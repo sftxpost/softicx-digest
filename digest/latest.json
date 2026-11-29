@@ -459,6 +459,53 @@
      "text": "EA устроила аттракцион невиданной щедрости в The Sims 4 — в игре раздадут 13 DLC с одеждой, мебелью и аксессуарами.\n\nПервым можно забрать комплект Rock & Carry. Остальные наборы будут выкатывать по расписанию до середины января:\n• Ноябрь: 30-е;\n• Декабрь: 3, 7, 10, 14, 17, 21 и 23-е;\n• Январь: 4, 7, 11 и 14-е.\n\nКаждый подарок будет висеть во внутриигровом маркетплейсе бесплатно шесть недель после появления.\n\n🎮КиберТопор — Подписаться"
     }
    ]
+  },
+  {
+   "first_seen": "2026-11-29T18:20+03:00",
+   "title": "В России снова возникли перебои с топливом на заправках",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/petrovtel/84586",
+     "channel": "petrovtel",
+     "time": "2026-11-29T17:34:13+03:00",
+     "media": "1 фото, 4 видео",
+     "links": [],
+     "text": "В России вновь возникли перебои с топливом на заправках\n\nАвтомобилисты из разных регионов сообщают о дефиците горючего и введении ограничений на его продажу на некоторых АЗС.\n\nКК 🐀"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-11-29T18:20+03:00",
+   "title": "Durev VPN разобрал, как бот ALL VPN выдаёт серверы одного хостера за известные VPN-бренды",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/blokirovki_runeta/2209",
+     "channel": "blokirovki_runeta",
+     "time": "2026-11-29T16:45:53+03:00",
+     "media": "1 фото",
+     "links": [
+      "https://youtu.be/eEHlIdOKXk0"
+     ],
+     "text": "🌟 На YouTube-канале Durev VPN вышел новый ролик. \n\nПодробно разобрали, как рекламируемый на канале «Премия Дарвина» бот ALL VPN выдаёт серверы одного хостера за 50 известных VPN-брендов, прикрывается именем Durev VPN и палится на несуществующих локациях.\n\n@blokirovki_runeta"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-11-29T18:20+03:00",
+   "title": "Сюжетная часть Resident Evil Veronica может занять 12–15 часов, релиз в конце 2027 года",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/NewGameProject/33908",
+     "channel": "NewGameProject",
+     "time": "2026-11-29T17:39:01+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "Продолжительность сюжетной части Resident Evil Veronica может составить от 12 до 15 часов\n\nПо хронометражу, игра будет ближе к четвертой части: это делает Code Veronica немного длиннее ремейков второй и третьей частей\n\nРелиз намечен на конец 2027 года"
+    }
+   ]
   }
  ],
  "seen_urls": [
@@ -674,6 +721,7 @@
   "https://t.me/NewGameProject/33905",
   "https://t.me/NewGameProject/33906",
   "https://t.me/NewGameProject/33907",
+  "https://t.me/NewGameProject/33908",
   "https://t.me/SteamNetwork/37465",
   "https://t.me/SteamNetwork/37467",
   "https://t.me/SteamNetwork/37468",
@@ -1057,6 +1105,7 @@
   "https://t.me/blokirovki_runeta/2206",
   "https://t.me/blokirovki_runeta/2207",
   "https://t.me/blokirovki_runeta/2208",
+  "https://t.me/blokirovki_runeta/2209",
   "https://t.me/cybers/40046",
   "https://t.me/cybers/40048",
   "https://t.me/cybers/40049",
@@ -1239,6 +1288,7 @@
   "https://t.me/cybers/40635",
   "https://t.me/cybers/40636",
   "https://t.me/cybers/40637",
+  "https://t.me/cybers/40638",
   "https://t.me/media1337/28982",
   "https://t.me/media1337/28983",
   "https://t.me/media1337/28984",
@@ -1499,6 +1549,7 @@
   "https://t.me/media1337/29370",
   "https://t.me/media1337/29373",
   "https://t.me/media1337/29374",
+  "https://t.me/media1337/29375",
   "https://t.me/naebnet/17819",
   "https://t.me/naebnet/17821",
   "https://t.me/naebnet/17822",
@@ -2153,6 +2204,7 @@
   "https://t.me/petrovtel/84580",
   "https://t.me/petrovtel/84581",
   "https://t.me/petrovtel/84584",
+  "https://t.me/petrovtel/84586",
   "https://t.me/provod/24474",
   "https://t.me/provod/24475",
   "https://t.me/provod/24476",
@@ -2873,5 +2925,5 @@
   "https://t.me/retra/37266",
   "https://t.me/retra/37267"
  ],
- "updated": "2026-11-29T16:42+03:00"
+ "updated": "2026-11-29T18:20+03:00"
 }
