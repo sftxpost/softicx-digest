@@ -1,145 +1,6 @@
 {
  "topics": [
   {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "Sony продала заблокированную PlayStation 5 Pro за $900",
-   "games": true,
-   "posts": [
-    {
-     "url": "https://t.me/media1337/29512",
-     "channel": "media1337",
-     "time": "2026-12-09T21:12:11+03:00",
-     "media": "1 фото",
-     "links": [],
-     "text": "Sony продала парню заблокированную PlayStation 5 Pro за $900.\n\nЧел рассказал на Reddit, что заказал восстановленную консоль в официальном магазине PlayStation Direct. Уже при первом входе в аккаунт приставка выдала ошибку WS-116332-6 и не пустила его в PSN.\n\nПо словам парня, в поддержке ему сказали, что консоль числится украденной в базе Sony. Когда она туда попала, неизвестно.\n\n🌒 1337"
-    },
-    {
-     "url": "https://t.me/cybers/40874",
-     "channel": "cybers",
-     "time": "2026-12-09T20:59:14+03:00",
-     "media": "1 фото",
-     "links": [],
-     "text": "Sony продала чуваку заблокированную PlayStation 5 Pro за $900.\n\nЧел рассказал на Reddit, что заказал восстановленную консоль в официальном магазине PlayStation Direct. Уже при первом входе в аккаунт приставка выдала ошибку WS-116332-6 и не пустила его в PSN.\n\nПо словам парня, в поддержке ему сказали, что консоль числится украденной в базе Sony. Когда она туда попала, неизвестно.\n\nКонтора хороших ребят.\n\n🎮КиберТопор — Подписаться"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "Трутнев заявил, что Россия не должна блокировать интернет как Китай и КНДР",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/blokirovki_runeta/2285",
-     "channel": "blokirovki_runeta",
-     "time": "2026-12-09T21:47:10+03:00",
-     "media": "1 фото",
-     "links": [],
-     "text": "🫡 Россия не должна блокировать Интернет, как это происходит в Китае и КНДР, заявил помощник Путина Трутнев.\n\nНужны не жесткие запреты и ограничения, а борьба за внимание россиян интересным контентом.\n\nНужно развивать собственные сервисы и контент, чтобы они реально конкурировали с зарубежными платформами и честно завоевывали внимание и интерес россиян.\n\nТрутнева наверно уволят, совсем распоясался 🏃‍♂️\n\n@blokirovki_runeta"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "Анонсирована официальная игра по «Твин Пиксу» про агента Купера",
-   "games": true,
-   "posts": [
-    {
-     "url": "https://t.me/provod/25431",
-     "channel": "provod",
-     "time": "2026-12-09T20:48:43+03:00",
-     "media": "1 видео",
-     "links": [],
-     "text": "По «Твин Пиксу» выйдет официальная игра — культовый сериал получит ретрохоррор в духе олдовых Resident Evil и Dino Crisis.\n\nИграем за агента Дейла Купера, застрявшего в Чёрном вигваме. Будем исследовать городок, встречать знакомых персонажей, решать головоломки и выяснять, что произошло с Лорой Палмер.\n\nСобытия развернутся между вторым и третьим сезонами сериала, а графику стилизуют под игры эпохи PS1.\n\nВыходит уже в 2027 году.\n\n⚡️Провод"
-    },
-    {
-     "url": "https://t.me/retra/37457",
-     "channel": "retra",
-     "time": "2026-12-09T21:14:32+03:00",
-     "media": "1 видео",
-     "links": [],
-     "text": "По «Твин Пиксу» выйдет игра\n\nОфициально анонсирована Twin Peaks: The Game — полноценная видеоигра, основанная на культовом сериале Дэвида Линча.\n\nГлавным героем станет агент Дейл Купер. Действие развернётся между вторым и третьим сезонами сериала, когда Купер находится в Чёрном вигваме. Его воспоминания фрагментированы, и игроку предстоит заново пережить события первых двух сезонов, восстановить картину произошедшего и раскрыть тайну убийства Лоры Палмер.\n\nТо есть это не просто пересказ сериала: знакомые события будут представлены с новой перспективы.\n\nПри создании игры разработчики вдохновлял"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "iOS 27 запустили на Android без эмуляции и root-прав",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/provod/25432",
-     "channel": "provod",
-     "time": "2026-12-09T21:45:18+03:00",
-     "media": "1 видео",
-     "links": [
-      "https://github.com/tiann/iDroid/releases"
-     ],
-     "text": "iOS 27 запустили на Android — вайбкодеры намутили нативный порт, который ставится прямо поверх Android без удаления.\n\n• Работает без эмуляции и root-прав.\n• Скачивает оригинальную прошивку iPhone 14 с серверов Apple.\n• Запускает рабочий стол iOS, поддерживает звук и аппаратное ускорение графики.\n• После первой настройки загружается меньше чем за минуту.\n• Позволяет устанавливать незашифрованные IPA-приложения.\n\nПервый в мире эплдроид — iDroid.\n\n⚡️Провод"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "В Steam бесплатно раздают Call of Juarez: Gunslinger до 11 декабря",
-   "games": true,
-   "posts": [
-    {
-     "url": "https://t.me/SteamNetwork/38502",
-     "channel": "SteamNetwork",
-     "time": "2026-12-09T21:11:33+03:00",
-     "media": "4 фото",
-     "links": [
-      "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/"
-     ],
-     "text": "🎉🎉🎉🎉В Steam стартовала раздача Call of Juarez: Gunslinger\n\nЭто годный сюжетный шутер про Дикий Запад от разрабов Dying Light с перестрелками, ковбойскими дуэлями и охотой за преступниками\n\nУ игры 94% положительных отзывов, и она даёт +1 к значку коллекционера — лутаем до 11 декабря"
-    },
-    {
-     "url": "https://t.me/NewGameProject/34047",
-     "channel": "NewGameProject",
-     "time": "2026-12-09T22:07:03+03:00",
-     "media": "1 фото",
-     "links": [
-      "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/"
-     ],
-     "text": "‼️В Steam стартовала раздача Call of Juarez: Gunslinger — это шутер от первого лица в сеттинге Дикого запада\n\nЗабираем игру до 11 декабря 21:00 по МСК. Также игра даёт +1 к значку коллекционера"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "Yandex B2B Tech объединяет ИИ-сервисы в новое направление AI2B",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/naebnet/18359",
-     "channel": "naebnet",
-     "time": "2026-12-09T20:52:57+03:00",
-     "media": "1 фото",
-     "links": [
-      "https://www.rbc.ru/rbcfreenews/6b19189a0ab4ad6115057cfb?from=newsfeed"
-     ],
-     "text": "Yandex B2B Tech хочет занять половину рынка корпоративного ИИ и объединяет свои сервисы в новое направление AI2B. О планах компании в интервью «Радио РБК: Технологии и тренды» рассказал CEO Yandex Cloud Григорий Атрепьев.\n\nНа первом этапе в AI2B войдут Yandex AI Studio для создания ИИ-агентов, SpeechKit, SpeechSense и Алиса AI для бизнеса. Компания рассчитывает объединить инструменты в единую точку входа и ускорить разработку решений вместе с клиентами. При этом рост направления продолжается: в октябре коммерческий объём токенов в Yandex AI Studio увеличился по сравнению с сентябрём. \n\nТакже А"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-09T22:23+03:00",
-   "title": "Стартап Perfect от выходцев из OpenAI привлёк $70 млн на ИИ-видеоленту",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/naebnet/18360",
-     "channel": "naebnet",
-     "time": "2026-12-09T22:01:57+03:00",
-     "media": "1 видео",
-     "links": [
-      "https://x.com/Perfect/status/2130377192735711372?s=20"
-     ],
-     "text": "Такое будущее готовят корпорации: стартап Perfect от выходцев из OpenAI привлек $70 млн инвестиций на бесконечную ленту нейрослопа.\n\nКомпания придумала TikTok, в котором сам алгоритм рекомендаций промтит создание видео. В питче платформы говорят, что она «не находит идеальное видео — она его делает».\n\nДеньги компании уже дали Sequoia, Index и фонд OpenAI, и это только первый раунд инвестиций.\n\nАнонс Perfect собрал 1,6 млн просмотров и около 1 тыс. комментариев. Правда, там его чаще всего называют «одним из худших продуктов года»."
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-10T11:33+03:00",
    "title": "Гендиректор Nvidia Дженсен Хуанг будет получать $1 в год вместо $1,5 млн",
    "games": false,
@@ -288,6 +149,381 @@
       "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
      ],
      "text": "Онлайн в GTA VI придется подождать: мультиплеер может выйти не раньше лета 2027-го, пишет Kotaku.\n\nRockstar официально режим до сих пор не анонсировали. Слухи о запуске пока не подтверждали. Онлайн изначально хотели выпустить примерно через полгода после релиза.\n\nИгроки в поисках хоть какой-либо информации уже нашли много новостроек по всему Вайс-Сити, которые обещают «открыть летом».\n\nТакже, по слухам, Rockstar готовят анонсы на церемонию The Game Awards, которая пройдет сегодня ночью."
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "На The Game Awards анонсировали BioShock Memento Mori и ремейк BioShock 1",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/media1337/29532",
+     "channel": "media1337",
+     "time": "2026-12-11T04:16:40+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "Анонсировали Bioshock 4.\n\nНа The Game Awards показали первый трейлер игры «Bioshock: Memento Mori»!\n\n🌒 1337"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/38540",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:16:09+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Анонсирован новый BioShock — BioShock Memento Mori\n\nПока без даты релиза"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/38541",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:18:34+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Анонсирован новый BioShock — BioShock Memento Mori  Пока без даты релиза"
+    },
+    {
+     "url": "https://t.me/cybers/40915",
+     "channel": "cybers",
+     "time": "2026-12-11T04:15:54+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️⚡️⚡️Новый BioShock Mori официально анонсирован.\n\nBioShock Memento Mori выйдет в 2028 году.\n\n🎮КиберТопор — Подписаться"
+    },
+    {
+     "url": "https://t.me/cybers/40916",
+     "channel": "cybers",
+     "time": "2026-12-11T04:18:04+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Следом анонсировали ремейк BioShock 1.\n\n🎮КиберТопор — Подписаться"
+    },
+    {
+     "url": "https://t.me/NewGameProject/34069",
+     "channel": "NewGameProject",
+     "time": "2026-12-11T04:23:26+03:00",
+     "media": "2 видео",
+     "links": [],
+     "text": "Анонсирована новая часть BioShock — её назвали Memento Mori и пока без даты релиза\n\nТакже анонсировали ремейк BioShock 1, который выйдет в 2028 году"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "На The Game Awards показали трейлер «Ведьмака 4» с Геральтом и Леди Гагой, релиз в 2028 году",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/retra/37488",
+     "channel": "retra",
+     "time": "2026-12-11T04:37:02+03:00",
+     "media": "2 фото, 1 видео",
+     "links": [
+      "https://store.steampowered.com/app/5660540/The_Witcher_4/"
+     ],
+     "text": "В «Ведьмаке 4» появятся Геральт и Леди Гага в роли королевы вампиров — на The Game Awards показали новый трейлер игры, в котором наконец раскрыли подробности сюжета.\n\nСобытия четвёртой части развернутся на фоне нового Сопряжения сфер, из-за которого магия на Континенте начинает выходить из-под контроля, а в мире появляются невиданные ранее чудовища.\n\nРелиз в 2028 году. Можно добавить в вишлист Steam — ссылка\n\nr/#gaming"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/38542",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:25:14+03:00",
+     "media": "2 фото, 1 видео",
+     "links": [],
+     "text": "⚡️⚡️Геральт вернется в The Witcher 4 — вышел новый трейлер\n\nВ нем также заметили... Леди Гагу, которая будет играть управляющую Цинтрой\n\nРелиз в 2028 году"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/38545",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:30:05+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️⚡️Геральт вернется в The Witcher 4 — вышел новый трейлер  В нем также заметили... Леди Гагу, которая будет играть управляющую Цинтрой  Релиз в 2028 году"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/38546",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:32:52+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "The Witcher 4 получил страницу в Steam — игру уже можно кинуть в вишлист"
+    },
+    {
+     "url": "https://t.me/cybers/40917",
+     "channel": "cybers",
+     "time": "2026-12-11T04:22:03+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️⚡️Ведьмак 4 показывают прямо сейчас.\n\n🎮КиберТопор — Подписаться"
+    },
+    {
+     "url": "https://t.me/cybers/40920",
+     "channel": "cybers",
+     "time": "2026-12-11T04:27:40+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Смотрим новый трейлер «Ведьмака 4» полностью.\n\n🎮КиберТопор — Подписаться"
+    },
+    {
+     "url": "https://t.me/cybers/40922",
+     "channel": "cybers",
+     "time": "2026-12-11T04:34:32+03:00",
+     "media": "1 фото",
+     "links": [
+      "https://store.steampowered.com/app/5660540/%D0%92%D0%B5%D0%B4%D1%8C%D0%BC%D0%B0%D0%BA_4"
+     ],
+     "text": "«Ведьмак 4» не получит русскую озвучку, только субтитры — страничка игры появилась в Steam.\n\n🎮КиберТопор — Подписаться"
+    },
+    {
+     "url": "https://t.me/NewGameProject/34071",
+     "channel": "NewGameProject",
+     "time": "2026-12-11T04:26:42+03:00",
+     "media": "2 фото, 1 видео",
+     "links": [
+      "https://store.steampowered.com/app/5660540/%D0%92%D0%B5%D0%B4%D1%8C%D0%BC%D0%B0%D0%BA_4/"
+     ],
+     "text": "⚡️Геральт вернётся в The Witcher 4 — показали новый трейлер игры вместе со страницей в Steam\n\nТакже в нём заметили Леди Гагу\n\nUPD. русской озвучки не будет"
+    },
+    {
+     "url": "https://t.me/naebnet/18378",
+     "channel": "naebnet",
+     "time": "2026-12-11T04:26:17+03:00",
+     "media": "1 видео",
+     "links": [
+      "https://x.com/thewitcher/status/2131198226137039001?s=20"
+     ],
+     "text": "Вышел большой трейлер «Ведьмака 4» — игру релизнут в 2028 году.\n\nПоказали монстров и даже старого Геральта, а также как Цири превратилась в ведьмачку.\n\nА еще одного из персонажей будет играть Леди Гага."
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Третий сезон сериала Fallout выйдет летом 2027 года",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/SteamNetwork/38547",
+     "channel": "SteamNetwork",
+     "time": "2026-12-11T04:49:38+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Третий сезон сериала Fallout выйдет летом 2027 года\n\nВ трейлере засветился Либерти-прайм"
+    },
+    {
+     "url": "https://t.me/cybers/40925",
+     "channel": "cybers",
+     "time": "2026-12-11T04:50:44+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Fallout вернётся с новым сезоном уже летом 2027 года.\n\nВ трейлере показали и Либерти-прайм.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Star Wars: Galactic Racer признали лучшей гонкой года на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40905",
+     "channel": "cybers",
+     "time": "2026-12-11T03:36:21+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшая гонка года — Star Wars: Galactic Racer.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Анонсирована игра C2135 про «убийство богов»",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40906",
+     "channel": "cybers",
+     "time": "2026-12-11T03:37:05+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Анонсирована C2135 — игра про «убийство богов»\n\nГлавным героем выступит белая девушка.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Marvel’s Wolverine признали лучшей игрой с расширенными возможностями на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40907",
+     "channel": "cybers",
+     "time": "2026-12-11T03:38:33+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "Marvel’s Wolverine — лучшая игра с «расширенными возможностями»\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Открытая бета Monster Hunter Ascendance стартует сегодня ночью и продлится до 14 декабря",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40908",
+     "channel": "cybers",
+     "time": "2026-12-11T03:40:37+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "Открытая бетка Monster Hunter Ascendance стартует уже сегодня ночью и будет идти до 14 декабря.\n\nСыграть можно на PS5, Xbox Series, PC.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Humankind 2 выйдет в раннем доступе 16 марта",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40909",
+     "channel": "cybers",
+     "time": "2026-12-11T03:42:36+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "Humankind 2 выпустят уже 16 марта в раннем доступе.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "На The Game Awards League of Legends признали лучшей киберспортивной игрой, Team Vitality — лучшей командой, а Yatoro — лучшим киберспортсменом",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40910",
+     "channel": "cybers",
+     "time": "2026-12-11T03:43:23+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшая киберспортивная игра — League of Legends.\n\nЛучшая команда — Team Vitality.\nЛучший киберспортсмен — Yatoro.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "The Legend of Zelda: Ocarina of Time получила награду за лучший визуальный стиль на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40911",
+     "channel": "cybers",
+     "time": "2026-12-11T03:54:21+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучший визуальный стиль — The Legend of Zelda: Ocarina of Time.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "«Ведьмак 3: Дикая охота» признали лучшей поддерживаемой игрой на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40912",
+     "channel": "cybers",
+     "time": "2026-12-11T03:59:41+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшей поддерживаемой игрой оказалась… «Ведьмак 3: Дикая охота»\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Люсия из GTA VI получила награду за лучшую актёрскую игру на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40914",
+     "channel": "cybers",
+     "time": "2026-12-11T04:13:26+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшая актёрская игра — Люсия из GTA VI. \n\nЕе сыграла Манни Л. Перес.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Новый Dead Rising выйдет в 2028 году",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40921",
+     "channel": "cybers",
+     "time": "2026-12-11T04:30:02+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "⚡️Новый Dead Rising выпустят в 2028 году.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Phantom Blade Zero признали лучшей action-игрой на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40923",
+     "channel": "cybers",
+     "time": "2026-12-11T04:36:10+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшая action-игра — Phantom Blade Zero.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Вышел трейлер Final Fantasy VII Revelation, релиз 8 апреля 2027 года",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40924",
+     "channel": "cybers",
+     "time": "2026-12-11T04:44:13+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "Вышел трейлер Final Fantasy VII Revelation.\n\nРелиз 8 апреля 2027 года.\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "GTA 6 получила награду за лучшую музыку на The Game Awards",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/cybers/40926",
+     "channel": "cybers",
+     "time": "2026-12-11T04:56:34+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Лучшая музыка — GTA 6.\n\nПоздравляем?\n\n🎮КиберТопор — Подписаться"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-11T04:58+03:00",
+   "title": "Автор Resident Evil анонсировал Project Sanguis",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/NewGameProject/34074",
+     "channel": "NewGameProject",
+     "time": "2026-12-11T04:49:17+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "‼️Автор Resident Evil анонсировал Project Sanguis — деталей по игре пока нет\n\nСам проект находится на стадии разработки"
     }
    ]
   }
@@ -520,6 +756,9 @@
   "https://t.me/NewGameProject/34021",
   "https://t.me/NewGameProject/34033",
   "https://t.me/NewGameProject/34047",
+  "https://t.me/NewGameProject/34069",
+  "https://t.me/NewGameProject/34071",
+  "https://t.me/NewGameProject/34074",
   "https://t.me/SteamNetwork/37465",
   "https://t.me/SteamNetwork/37467",
   "https://t.me/SteamNetwork/37468",
@@ -718,6 +957,12 @@
   "https://t.me/SteamNetwork/38506",
   "https://t.me/SteamNetwork/38514",
   "https://t.me/SteamNetwork/38515",
+  "https://t.me/SteamNetwork/38540",
+  "https://t.me/SteamNetwork/38541",
+  "https://t.me/SteamNetwork/38542",
+  "https://t.me/SteamNetwork/38545",
+  "https://t.me/SteamNetwork/38546",
+  "https://t.me/SteamNetwork/38547",
   "https://t.me/blokirovki_runeta/1993",
   "https://t.me/blokirovki_runeta/1994",
   "https://t.me/blokirovki_runeta/1995",
@@ -1139,6 +1384,29 @@
   "https://t.me/cybers/40874",
   "https://t.me/cybers/40880",
   "https://t.me/cybers/40881",
+  "https://t.me/cybers/40904",
+  "https://t.me/cybers/40905",
+  "https://t.me/cybers/40906",
+  "https://t.me/cybers/40907",
+  "https://t.me/cybers/40908",
+  "https://t.me/cybers/40909",
+  "https://t.me/cybers/40910",
+  "https://t.me/cybers/40911",
+  "https://t.me/cybers/40912",
+  "https://t.me/cybers/40913",
+  "https://t.me/cybers/40914",
+  "https://t.me/cybers/40915",
+  "https://t.me/cybers/40916",
+  "https://t.me/cybers/40917",
+  "https://t.me/cybers/40918",
+  "https://t.me/cybers/40919",
+  "https://t.me/cybers/40920",
+  "https://t.me/cybers/40921",
+  "https://t.me/cybers/40922",
+  "https://t.me/cybers/40923",
+  "https://t.me/cybers/40924",
+  "https://t.me/cybers/40925",
+  "https://t.me/cybers/40926",
   "https://t.me/media1337/28982",
   "https://t.me/media1337/28983",
   "https://t.me/media1337/28984",
@@ -1419,6 +1687,8 @@
   "https://t.me/media1337/29512",
   "https://t.me/media1337/29516",
   "https://t.me/media1337/29517",
+  "https://t.me/media1337/29531",
+  "https://t.me/media1337/29532",
   "https://t.me/naebnet/17819",
   "https://t.me/naebnet/17821",
   "https://t.me/naebnet/17822",
@@ -1674,6 +1944,7 @@
   "https://t.me/naebnet/18360",
   "https://t.me/naebnet/18364",
   "https://t.me/naebnet/18365",
+  "https://t.me/naebnet/18378",
   "https://t.me/petrovtel/83885",
   "https://t.me/petrovtel/83886",
   "https://t.me/petrovtel/83887",
@@ -2893,7 +3164,8 @@
   "https://t.me/retra/37440",
   "https://t.me/retra/37443",
   "https://t.me/retra/37457",
-  "https://t.me/retra/37459"
+  "https://t.me/retra/37459",
+  "https://t.me/retra/37488"
  ],
- "updated": "2026-12-10T11:33+03:00"
+ "updated": "2026-12-11T04:58+03:00"
 }
