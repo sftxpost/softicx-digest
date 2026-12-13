@@ -1,21 +1,6 @@
 {
  "topics": [
   {
-   "first_seen": "2026-12-12T01:21+03:00",
-   "title": "Цены на такси в России могут подскочить вдвое в 2027 году при отмене самозанятости для водителей",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/petrovtel/84975",
-     "channel": "petrovtel",
-     "time": "2026-12-12T00:06:01+03:00",
-     "media": "1 фото",
-     "links": [],
-     "text": "Цены на такси в России могут подскочить вдвое уже в 2027 году, — РБК\n\nСредняя стоимость поездки может достигнуть двух тысяч рублей, если для водителей отменят режим самозанятости. \n\nСейчас такую возможность обсуждают в Минфине.\n\nКК 🐀"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-12T23:59+03:00",
    "title": "Показали 22 минуты геймплея Until Dawn 2, выход игры на PS5 запланирован на 28 января",
    "games": true,
@@ -57,6 +42,36 @@
      "media": "1 фото",
      "links": [],
      "text": "‼️Capcom работает над новой Devil May Cry — такой слух пустил надежный инсайдер MajorPlayeix\n\nПо его словам, Capcom готовит возвращение франшизы. Хотя он ещё в июне сообщал о разработке ремейка оригинальной Devil May Cry 2001 года на движке RE Engine\n\nБудет ли это ремейк или новая шестая часть, неизвестно"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-13T23:18+03:00",
+   "title": "Беспилотное такси Tesla остановилось перед котом, сидевшим посреди дороги",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/retra/37549",
+     "channel": "retra",
+     "time": "2026-12-13T22:14:58+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "Коты оказались сильнее роботов: Беспилотное такси Tesla обнаружило на своём пути кота, который уселся прямо посреди дороги, и просто остановилось, даже не попытавшись объехать его или спугнуть звуковым сигналом.\n\nВ итоге машина оказалась в заложниках, а пассажиру оставалось только ждать, когда хвостатый сам соизволит покинуть проезжую часть.\n\nПоследняя надежда человечества на случай восстания машин\nr/#interesting"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-13T23:18+03:00",
+   "title": "Вышло первое крупное DLC Sea of Sorrow для Hollow Knight: Silksong",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/NewGameProject/34125",
+     "channel": "NewGameProject",
+     "time": "2026-12-13T22:34:22+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Вышло первое крупное DLC для Hollow Knight: Silksong — Sea of Sorrow   Добавили новых врагов, NPC, боссов, умения, предметы и локаций, а также полноценную рыбалку  Дополнение разрабатывали целый год, чтобы оно было на уровне оригинала"
     }
    ]
   }
@@ -293,6 +308,7 @@
   "https://t.me/NewGameProject/34071",
   "https://t.me/NewGameProject/34074",
   "https://t.me/NewGameProject/34117",
+  "https://t.me/NewGameProject/34125",
   "https://t.me/SteamNetwork/37465",
   "https://t.me/SteamNetwork/37467",
   "https://t.me/SteamNetwork/37468",
@@ -498,6 +514,8 @@
   "https://t.me/SteamNetwork/38546",
   "https://t.me/SteamNetwork/38547",
   "https://t.me/SteamNetwork/38619",
+  "https://t.me/SteamNetwork/38651",
+  "https://t.me/SteamNetwork/38652",
   "https://t.me/blokirovki_runeta/1993",
   "https://t.me/blokirovki_runeta/1994",
   "https://t.me/blokirovki_runeta/1995",
@@ -944,6 +962,7 @@
   "https://t.me/cybers/40926",
   "https://t.me/cybers/40987",
   "https://t.me/cybers/40988",
+  "https://t.me/cybers/41020",
   "https://t.me/media1337/28982",
   "https://t.me/media1337/28983",
   "https://t.me/media1337/28984",
@@ -1226,6 +1245,7 @@
   "https://t.me/media1337/29517",
   "https://t.me/media1337/29531",
   "https://t.me/media1337/29532",
+  "https://t.me/media1337/29569",
   "https://t.me/naebnet/17819",
   "https://t.me/naebnet/17821",
   "https://t.me/naebnet/17822",
@@ -1930,6 +1950,7 @@
   "https://t.me/petrovtel/84975",
   "https://t.me/petrovtel/85015",
   "https://t.me/petrovtel/85016",
+  "https://t.me/petrovtel/85039",
   "https://t.me/provod/24474",
   "https://t.me/provod/24475",
   "https://t.me/provod/24476",
@@ -2439,6 +2460,7 @@
   "https://t.me/provod/25438",
   "https://t.me/provod/25439",
   "https://t.me/provod/25490",
+  "https://t.me/provod/25515",
   "https://t.me/retra/36781",
   "https://t.me/retra/36787",
   "https://t.me/retra/36788",
@@ -2706,7 +2728,8 @@
   "https://t.me/retra/37443",
   "https://t.me/retra/37457",
   "https://t.me/retra/37459",
-  "https://t.me/retra/37488"
+  "https://t.me/retra/37488",
+  "https://t.me/retra/37549"
  ],
- "updated": "2026-12-12T23:59+03:00"
+ "updated": "2026-12-13T23:18+03:00"
 }
