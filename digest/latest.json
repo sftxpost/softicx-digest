@@ -355,6 +355,61 @@
      "text": "В Spotify разрешили выгружать свою музыку в облако — можно добавить свою аудиотеку и слушать с любого девайса.\n\nПодойдет все, чего нет в каталоге: песни, голосовые, лекции. Бесплатно дают загрузить до 10 часов записей, с подпиской — до 100. Треком можно делиться с десятью людьми. На поиск и рекомендации он не влияет.\n\nФункцию уже начали раскатывать."
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-18T01:26+03:00",
+   "title": "Telegram Premium подорожает с 1 января 2027 года — заранее предлагают купить подписку на два года за 2990 рублей",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/blokirovki_runeta/2356",
+     "channel": "blokirovki_runeta",
+     "time": "2026-12-18T00:40:31+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "❗️Telegram Premium подорожает для россиян.\n\nЗаранее предупреждают.\n\n@blokirovki_runeta"
+    },
+    {
+     "url": "https://t.me/provod/25641",
+     "channel": "provod",
+     "time": "2026-12-18T00:05:02+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️Telegram Premium подорожает с 1 января 2027 года — Телеграм предлагает заранее купить Premium на два года за 2990 рублей.\n\nСколько он будет стоить в будущем — неизвестно.\n\nМы уже не удивляемся.\n\n⚡️ Провод"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-18T01:26+03:00",
+   "title": "Warner Bros снимет фильм по «Атаке титанов» с живыми актёрами, режиссёром станет Хуан Антонио Байона",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/provod/25640",
+     "channel": "provod",
+     "time": "2026-12-17T23:29:56+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️ По «Атаке титанов» снимут ФИЛЬМ с живыми актёрами — Warner Bros уже работает над экранизацией.\n\nРежиссёром выступит Хуан Антонио Байона, («Мир юрского периода 2» и «Общество снега».)\n\n⚡️ Провод"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-18T01:26+03:00",
+   "title": "Браузер Arc официально «убьют» 22 декабря",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/naebnet/18520",
+     "channel": "naebnet",
+     "time": "2026-12-18T00:01:01+03:00",
+     "media": "1 фото",
+     "links": [
+      "http://byearc.com/"
+     ],
+     "text": "Хайповый браузер Arc официально «убьют» 22 декабря: в честь этого фанаты приложения собрали 100+ похожих браузеров.\n\nArc запустил моду на вертикальный таб-бар и сделал популярными функции вроде раздельных пространств, автозакрытия ненужных вкладок и предпросмотра страниц.\n\nТеперь есть большая подборка стильных и удобных браузеров. Сохраняем: byearc.com"
+    }
+   ]
   }
  ],
  "seen_urls": [
@@ -1026,6 +1081,7 @@
   "https://t.me/blokirovki_runeta/2351",
   "https://t.me/blokirovki_runeta/2354",
   "https://t.me/blokirovki_runeta/2355",
+  "https://t.me/blokirovki_runeta/2356",
   "https://t.me/cybers/40046",
   "https://t.me/cybers/40048",
   "https://t.me/cybers/40049",
@@ -1814,6 +1870,7 @@
   "https://t.me/naebnet/18503",
   "https://t.me/naebnet/18513",
   "https://t.me/naebnet/18514",
+  "https://t.me/naebnet/18520",
   "https://t.me/petrovtel/83885",
   "https://t.me/petrovtel/83886",
   "https://t.me/petrovtel/83887",
@@ -2272,6 +2329,7 @@
   "https://t.me/petrovtel/85148",
   "https://t.me/petrovtel/85149",
   "https://t.me/petrovtel/85150",
+  "https://t.me/petrovtel/85152",
   "https://t.me/provod/24474",
   "https://t.me/provod/24475",
   "https://t.me/provod/24476",
@@ -2791,6 +2849,8 @@
   "https://t.me/provod/25628",
   "https://t.me/provod/25637",
   "https://t.me/provod/25638",
+  "https://t.me/provod/25640",
+  "https://t.me/provod/25641",
   "https://t.me/retra/36781",
   "https://t.me/retra/36787",
   "https://t.me/retra/36788",
@@ -3069,5 +3129,5 @@
   "https://t.me/retra/37618",
   "https://t.me/retra/37619"
  ],
- "updated": "2026-12-17T21:01+03:00"
+ "updated": "2026-12-18T01:26+03:00"
 }
