@@ -1,50 +1,6 @@
 {
  "topics": [
   {
-   "first_seen": "2026-12-31T16:26+03:00",
-   "title": "«Ведьмак 3» получил бесплатный кооп-мод на четырёх игроков",
-   "games": true,
-   "posts": [
-    {
-     "url": "https://t.me/cybers/41384",
-     "channel": "cybers",
-     "time": "2026-12-31T15:13:48+03:00",
-     "media": "1 фото, 3 видео",
-     "links": [
-      "https://w3mp.com/features"
-     ],
-     "text": "«Ведьмак 3» теперь можно пройти с корешами — вышел бесплатный кооп-мод на четырёх человек.\n\nВыбираем одного из 16 персонажей или создаём собственного ведьмака — дальше всей пати проходим сюжетку, закрываем побочки и даже DLC, а в диалогах голосуем за нужные реплики.\n\nЕщё завезли индивидуальную прокачку, колесо эмоций, совместные покатушки на лошади и зарубы в Гвинт.\n\nОтдыхаем на праздниках — тут.\n\n🎮КиберТопор — Подписаться"
-    },
-    {
-     "url": "https://t.me/NewGameProject/34296",
-     "channel": "NewGameProject",
-     "time": "2026-12-31T16:24:25+03:00",
-     "media": "1 видео",
-     "links": [
-      "https://w3mp.com/features"
-     ],
-     "text": "«Ведьмак 3» получил кооп-мод до 4-х игроков\n\nДрузья могут выбрать одного из 16 персонажей, проходить сюжетку, закрывать сайд-квесты, выбирать реплики в диалогах, играть в Гвинт и так далее"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-31T16:26+03:00",
-   "title": "ИИ нашёл уязвимости в алгоритмах шифрования P-256 и Ed25519, АНБ дало год на замену",
-   "games": false,
-   "posts": [
-    {
-     "url": "https://t.me/naebnet/18784",
-     "channel": "naebnet",
-     "time": "2026-12-31T14:28:16+03:00",
-     "media": "1 фото",
-     "links": [
-      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-     ],
-     "text": "Нейронки добрались до защиты сайтов, iMessage и серверов: АНБ США назвали алгоритмы шифрования, в которых ИИ нашел уязвимости.\n\nВ списке есть протоколы P-256 и Ed25519: на первом работают многие сайты и iMessage, со вторым админы заходят на серверы, где работают сайты и приложения. Госсистемам США дали на замену год, хотя раньше переход хотели растянуть до 2035-го.\n\nМассовой угрозы пока нет, но АНБ призывает срочно отказаться от этих алгоритмов. Обычным юзерам остается не откладывать обновления."
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-31T23:40+03:00",
    "title": "Новогодняя ёлка сгорела дотла из-за попадания фейерверка в Новой Москве",
    "games": false,
@@ -58,18 +14,104 @@
      "text": "Новогодняя ёлка сгорела дотла из-за фейерверка в Новой Москве\n\nПо данным SHOT, один из зарядов салюта попал прямо в ёлку на улице Бианки. Конструкция полыхала около получаса, пока прибывшие пожарные не потушили остатки праздничного дерева.\n\nКК 🐀"
     }
    ]
+  },
+  {
+   "first_seen": "2027-01-01T16:55+03:00",
+   "title": "Кружки в Telegram получили новые формы и двойную камеру",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/petrovtel/85587",
+     "channel": "petrovtel",
+     "time": "2027-01-01T15:28:37+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "Кружки в Telegram теперь можно сделать сердечками, квадратиками или шестиугольниками\n\nФункция появилось в обновлённом приложении. Также появилась функция двойной камеры — теперь можно вести запись одновременно с фронтальной и с задней камер.\n\nКК 🐀"
+    },
+    {
+     "url": "https://t.me/naebnet/18836",
+     "channel": "naebnet",
+     "time": "2027-01-01T15:04:59+03:00",
+     "media": "1 видео",
+     "links": [
+      "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.6.0"
+     ],
+     "text": "Кружки в Telegram теперь не только круглые: в новогоднем обновлении добавили видеосообщения в форме сердца, квадрата и шестиугольника.\n\nМенять форму могут только подписчики Premium. Еще появилась возможность переключать объективы и двойная камера — кружок записывается сразу на фронтальную и основную.\n\nА в бета-версию для ПК наконец завезли секретные чаты — раньше они были только на телефонах и macOS."
+    }
+   ]
+  },
+  {
+   "first_seen": "2027-01-01T16:55+03:00",
+   "title": "В Minecraft найден сид, похожий на Россию",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/provod/25968",
+     "channel": "provod",
+     "time": "2027-01-01T16:22:52+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "⚡️ Россию нашли в Майнкрафте: парень перебрал 30 миллионов (!) игровых сидов, чтобы найти самый похожий на страну.\n\nЛовим: 13106938 (работает на Java 1.6.4)\nКоординаты в игре: X -62448; Z 28722\n\n⚡️Провод"
+    },
+    {
+     "url": "https://t.me/SteamNetwork/39064",
+     "channel": "SteamNetwork",
+     "time": "2027-01-01T16:23:18+03:00",
+     "media": "1 фото",
+     "links": [],
+     "text": "В Minecraft нашли сид, похожий на Россию — ради этого чел перебрал аж 30 миллионов вариантов генерации мира\n\nСид: 13106938 (Java 1.6.4)\nКоординаты: X -62448, Z 28722"
+    }
+   ]
+  },
+  {
+   "first_seen": "2027-01-01T16:55+03:00",
+   "title": "Новогодний эфир федеральных телеканалов с нейросетевыми песнями",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/petrovtel/85588",
+     "channel": "petrovtel",
+     "time": "2027-01-01T16:20:17+03:00",
+     "media": "2 фото, 3 видео",
+     "links": [],
+     "text": "Новогодний эфир федеральных телеканалов заполонил нейрослоп\n\nАртисты исполняли сгенерированные нейросетями песни, а в перерывах зрителям показывали дешёвые ИИ-скетчи с участием звёзд.\n\nКК 🐀"
+    }
+   ]
+  },
+  {
+   "first_seen": "2027-01-01T16:55+03:00",
+   "title": "Метеорит влетел в вулкан в Гватемале",
+   "games": false,
+   "posts": [
+    {
+     "url": "https://t.me/retra/37835",
+     "channel": "retra",
+     "time": "2027-01-01T16:21:02+03:00",
+     "media": "1 видео",
+     "links": [],
+     "text": "В Гватемале засняли, как метеорит влетел в вулкан прямо во время извержения. По местным поверьям это предвестник смерти и разрушения.\n\nА вот и прогноз на 2027 год\nr/#interestingasfuck"
+    }
+   ]
+  },
+  {
+   "first_seen": "2027-01-01T16:55+03:00",
+   "title": "Skyblivion выйдет 20 марта",
+   "games": true,
+   "posts": [
+    {
+     "url": "https://t.me/NewGameProject/34299",
+     "channel": "NewGameProject",
+     "time": "2027-01-01T15:17:05+03:00",
+     "media": "1 видео",
+     "links": [
+      "https://youtu.be/axN2y-pwBOY?si=kq854gbhoLy8uzIs"
+     ],
+     "text": "Skyblivion выйдет 20 марта — это масштабный фанатский ремейк, которая переносит Oblivion на движок Skyrim\n\nРазрабы уже дропнули 30-минутный ролик с демонстрацией графона, интерфейса, квестов, магии и многого другого"
+    }
+   ]
   }
  ],
  "seen_urls": [
-  "https://t.me/NewGameProject/33691",
-  "https://t.me/NewGameProject/33692",
-  "https://t.me/NewGameProject/33693",
-  "https://t.me/NewGameProject/33696",
-  "https://t.me/NewGameProject/33698",
-  "https://t.me/NewGameProject/33701",
-  "https://t.me/NewGameProject/33702",
-  "https://t.me/NewGameProject/33703",
-  "https://t.me/NewGameProject/33704",
   "https://t.me/NewGameProject/33705",
   "https://t.me/NewGameProject/33715",
   "https://t.me/NewGameProject/33716",
@@ -250,6 +292,7 @@
   "https://t.me/NewGameProject/34287",
   "https://t.me/NewGameProject/34290",
   "https://t.me/NewGameProject/34296",
+  "https://t.me/NewGameProject/34299",
   "https://t.me/SteamNetwork/37465",
   "https://t.me/SteamNetwork/37467",
   "https://t.me/SteamNetwork/37468",
@@ -513,6 +556,7 @@
   "https://t.me/SteamNetwork/39033",
   "https://t.me/SteamNetwork/39053",
   "https://t.me/SteamNetwork/39054",
+  "https://t.me/SteamNetwork/39064",
   "https://t.me/blokirovki_runeta/1993",
   "https://t.me/blokirovki_runeta/1994",
   "https://t.me/blokirovki_runeta/1995",
@@ -760,6 +804,7 @@
   "https://t.me/blokirovki_runeta/2472",
   "https://t.me/blokirovki_runeta/2473",
   "https://t.me/blokirovki_runeta/2476",
+  "https://t.me/blokirovki_runeta/2483",
   "https://t.me/cybers/40046",
   "https://t.me/cybers/40048",
   "https://t.me/cybers/40049",
@@ -1004,6 +1049,7 @@
   "https://t.me/cybers/41384",
   "https://t.me/cybers/41388",
   "https://t.me/cybers/41400",
+  "https://t.me/cybers/41409",
   "https://t.me/media1337/28982",
   "https://t.me/media1337/28983",
   "https://t.me/media1337/28984",
@@ -1650,6 +1696,7 @@
   "https://t.me/naebnet/18801",
   "https://t.me/naebnet/18802",
   "https://t.me/naebnet/18808",
+  "https://t.me/naebnet/18836",
   "https://t.me/petrovtel/83885",
   "https://t.me/petrovtel/83886",
   "https://t.me/petrovtel/83887",
@@ -2170,6 +2217,8 @@
   "https://t.me/petrovtel/85564",
   "https://t.me/petrovtel/85566",
   "https://t.me/petrovtel/85573",
+  "https://t.me/petrovtel/85587",
+  "https://t.me/petrovtel/85588",
   "https://t.me/provod/24474",
   "https://t.me/provod/24475",
   "https://t.me/provod/24476",
@@ -2748,6 +2797,7 @@
   "https://t.me/provod/25942",
   "https://t.me/provod/25946",
   "https://t.me/provod/25955",
+  "https://t.me/provod/25968",
   "https://t.me/retra/36781",
   "https://t.me/retra/36787",
   "https://t.me/retra/36788",
@@ -3060,7 +3110,8 @@
   "https://t.me/retra/37794",
   "https://t.me/retra/37823",
   "https://t.me/retra/37824",
-  "https://t.me/retra/37830"
+  "https://t.me/retra/37830",
+  "https://t.me/retra/37835"
  ],
- "updated": "2026-12-31T23:40+03:00"
+ "updated": "2027-01-01T16:55+03:00"
 }
